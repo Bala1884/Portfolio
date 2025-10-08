@@ -4,10 +4,9 @@ import { Heart, Github, Linkedin, Mail, Twitter } from 'lucide-react';
 
 export default function Footer({ theme }) {
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Mail, href: '#', label: 'Email' },
+    { icon: Github, href: 'https://github.com/Bala1884', label: 'GitHub' },
+    { icon: Linkedin, href: 'www.linkedin.com/in/balamurugan-r-74612b263', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:shakthibala1884@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -103,7 +102,7 @@ export default function Footer({ theme }) {
           }`}
         >
           <p className="flex items-center justify-center gap-1">
-            Made with <Heart className="w-4 h-4 text-red-500 fill-red-500" /> by John Doe © 2024
+            Made with <Heart className="w-4 h-4 text-red-500 fill-red-500" /> Balamurugan R © 2025
           </p>
         </div>
       </div>

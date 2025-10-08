@@ -105,17 +105,24 @@ export default function Hero({ theme }) {
               <Mail className="w-5 h-5 mr-2" />
               Get In Touch
             </Button>
-            <Button
-              variant="outline"
-              className={`px-8 py-6 text-lg rounded-xl ${
-                theme === 'dark'
-                  ? 'border-slate-700 text-slate-300 hover:bg-slate-800'
-                  : 'border-slate-300 text-slate-700 hover:bg-slate-100'
-              }`}
+            <a
+              href="/Balamurugan_Resume.pdf"
+              download="Balamurugan_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <Download className="w-5 h-5 mr-2" />
-              Download CV
-            </Button>
+              <Button
+                variant="outline"
+                className={`px-8 py-6 text-lg rounded-xl ${
+                  theme === 'dark'
+                    ? 'border-slate-700 text-slate-300 hover:bg-slate-800'
+                    : 'border-slate-300 text-slate-700 hover:bg-slate-100'
+                }`}
+              >
+                <Download className="w-5 h-5 mr-2" />
+                Download CV
+              </Button>
+            </a>
           </motion.div>
 
           <motion.div
@@ -125,9 +132,9 @@ export default function Hero({ theme }) {
             transition={{ delay: 1 }}
           >
             {[
-              { icon: Github, href: '#' },
-              { icon: Linkedin, href: '#' },
-              { icon: Mail, href: '#' },
+              { icon: Github, href: 'https://github.com/Bala1884' },
+              { icon: Linkedin, href: 'www.linkedin.com/in/balamurugan-r-74612b263' },
+              { icon: Mail, href: 'mailto:shakthibala1884@gmail.com' },
             ].map((social, index) => (
               <motion.a
                 key={index}

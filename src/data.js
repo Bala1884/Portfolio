@@ -3,7 +3,11 @@ import {
   Code, Palette, Zap, Mail, Phone, MapPin, GraduationCap, Award, Briefcase, 
   Github, Linkedin, Twitter, Heart, ExternalLink 
 } from 'lucide-react';
-import blogImage from './assets/blog2.jpg'
+import blogImage from './assets/blog_website.jpg';
+import profilePicture from './assets/profile_picture.png';
+import subTrackerTemplate from './assets/subscription_tracker.png';
+import ecommerceTemplate from './assets/e-commerce.png';
+import avatarChatbot from './assets/avatar_chatbot.png'
 // About & Features
 export const aboutData = {
   features: [
@@ -23,7 +27,7 @@ export const aboutData = {
       description: 'Optimizing for speed and excellent user experience',
     },
   ],
-  profileImage: 'https://res.cloudinary.com/dqpdrpwpf/image/upload/v1759900596/Gemini_Generated_Image_nudiemnudiemnudi_nopiez.png',
+  profileImage: profilePicture,
   aboutTitle: 'Passionate Developer & Designer',
   aboutDescription1:
     'I’m Balamurugan R, a dedicated Computer Science and Design student at R.M.K Engineering College (2022–2026) with a strong passion for software development and problem-solving. I specialize in building full-stack web and mobile applications using technologies like React, Node.js, Fastify, and PostgreSQL. I’m also proficient in Java and enjoy tackling algorithmic challenges that sharpen my logical thinking and coding efficiency.',
@@ -50,24 +54,18 @@ export const educationData = {
     degree: 'B.E. Computer Science and Design',
     school: 'R.M.K Engineering College',
     period: '2022 - 2026',
-    description:
-      'Focused on software development, UI/UX design, and artificial intelligence. Developed multiple full-stack projects and participated in hackathons and tech events.',
     achievements: ['CGPA: 8.19 (upto 6th semester)', 'Vice President of Department'],
   },
   {
     degree: 'HSC (Higher Secondary)',
     school: "St. John's Matriculation Higher Secondary School",
     period: '2021 - 2022',
-    description:
-      'Completed higher secondary education with a focus on Computer Science and Mathematics.',
     achievements: ['Percentage: 88.3%'],
   },
   {
     degree: 'SSLC (Secondary School Leaving Certificate)',
     school: "St. John's Matriculation Higher Secondary School",
     period: '2019 - 2020',
-    description:
-      'Completed secondary education with distinction, building strong fundamentals in science and mathematics.',
     achievements: ['Percentage: 83.6%'],
   },
   ],
@@ -75,6 +73,8 @@ export const educationData = {
   'Won Technical Quiz event conducted by SIMATS',
   'Won Best Paper Award conducted by SIMATS',
   'Secured 2nd Place in the Mobile App Development Domain of Techxcelerate Hackathon conducted by BITS Pilani, Hyderabad',
+  'Won 3rd prize in photography club competition',
+
 ],
 
 };
@@ -113,9 +113,9 @@ export const experienceData = {
 // Footer Social Links
 export const footerData = {
   socialLinks: [
-    { icon: Github, href: '#https://github.com/Bala1884', label: 'GitHub' },
-    { icon: Linkedin, href: '#www.linkedin.com/in/balamurugan-r-74612b263', label: 'LinkedIn' },
-    { icon: Mail, href: '#', label: 'Email' },
+    { icon: Github, href: 'https://github.com/Bala1884', label: 'GitHub' },
+    { icon: Linkedin, href: 'www.linkedin.com/in/balamurugan-r-74612b263', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:shakthibala1884@gmail.com', label: 'Email' },
   ],
   copyright: {
     text: 'Made with',
@@ -130,7 +130,7 @@ export const projectsData = [
   {
     title: 'NextBuy - Full Stack E-commerce Platform',
     description: 'Built a dynamic e-commerce site with product listings, authentication, cart, and admin dashboard. Secured routes with JWT, integrated image uploads using Cloudinary, and implemented order management features.',
-    image: blogImage,
+    image: ecommerceTemplate,
     tech: ['React.js', 'Node.js', 'Express', 'Sequelize', 'PostgreSQL', 'Cloudinary', 'Tailwind CSS', 'JWT'],
     github: 'https://github.com/Bala1884/NextBuy-Ecommerce',
     demo: '#',
@@ -138,7 +138,7 @@ export const projectsData = [
   {
     title: 'TechTales - Full Stack Blog Website',
     description: 'Built a full-stack blogging platform with JWT authentication, rich-text posts, image uploads, comments, and likes. Optimized performance using Redis for session management and Sequelize ORM with PostgreSQL for relational data.',
-    image: 'https://images.unsplash.com/photo-1581092558400-066e9fca5988?w=600&h=400&fit=crop',
+    image: blogImage,
     tech: ['React.js (TypeScript)', 'Fastify (TypeScript)', 'PostgreSQL', 'Sequelize', 'Redis', 'Cloudinary', 'Tailwind CSS', 'JWT'],
     github: 'https://github.com/Bala1884/Tech_Tales-A_Blog_Website',
     demo: '#',
@@ -146,7 +146,7 @@ export const projectsData = [
   {
     title: 'Subscription Tracker – Backend Service',
     description: 'Developed a backend service using Express.js with modular routes, secured by JWT-based authentication and role-based authorization. Integrated MongoDB with Mongoose for managing subscription data and implemented scheduled email reminders for upcoming renewals.',
-    image: '',
+    image: subTrackerTemplate,
     tech: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT'],
     github: 'https://github.com/Bala1884/Subscription-Tracker',
     demo: '#',
@@ -154,7 +154,7 @@ export const projectsData = [
   {
     title: 'Avatar Chatbot',
     description: 'Created a 3D avatar interface using Three.js, allowing users to interact through voice input and receive dynamic responses. Fetched responses from Google Studio AI via a FastAPI backend, enabling real-time conversational flow.',
-    image: 'https://images.unsplash.com/photo-1605902711622-cfb43c4431a0?w=600&h=400&fit=crop',
+    image: avatarChatbot,
     tech: ['React.js', 'Three.js', 'FastAPI', 'Google Studio API'],
     github: 'https://github.com/Bala1884/Avatar-Chatbot',
     demo: '#',

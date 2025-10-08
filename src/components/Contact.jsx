@@ -13,11 +13,29 @@ export default function Contact({ theme }) {
     message: '',
   });
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('Form submitted:', formData);
-    // Handle form submission
-  };
+  const handleSubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const response = await fetch('https://formspree.io/f/xjkaeeav', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
+      alert('Message sent successfully!');
+      setFormData({ name: '', email: '', message: '' });
+    } else {
+      alert('Something went wrong.');
+    }
+  } catch (error) {
+    console.error(error);
+    alert('Network error, please try again later.');
+  }
+};
+
   const {contactInfo, introTitle, introText}=contactData;
   
  

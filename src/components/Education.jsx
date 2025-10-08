@@ -69,13 +69,7 @@ export default function Education({ theme }) {
                   </p>
                 </div>
               </div>
-              <p
-                className={`mb-4 ${
-                  theme === 'dark' ? 'text-slate-300' : 'text-slate-600'
-                }`}
-              >
-                {edu.description}
-              </p>
+              
               <div className="flex flex-wrap gap-2">
                 {edu.achievements.map((achievement, idx) => (
                   <span
