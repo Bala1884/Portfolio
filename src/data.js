@@ -30,7 +30,7 @@ export const aboutData = {
   profileImage: profilePicture,
   aboutTitle: 'Passionate Developer & Designer',
   aboutDescription1:
-    'I’m Balamurugan R, a dedicated Computer Science and Design student at R.M.K Engineering College (2022–2026) with a strong passion for software development and problem-solving. I specialize in building full-stack web and mobile applications using technologies like React, Node.js, Fastify, and PostgreSQL. I’m also proficient in Java and enjoy tackling algorithmic challenges that sharpen my logical thinking and coding efficiency.',
+    'I’m Balamurugan R, a dedicated Computer Science and Design student at R.M.K Engineering College (2022–2026) with a strong passion for software development and problem-solving. I specialize in building full-stack web and mobile applications using technologies like React, Node.js, Express.js, Fastify.js, and PostgreSQL. I’m also proficient in Java and enjoy tackling algorithmic challenges that sharpen my logical thinking and coding efficiency.',
   aboutDescription2:
     "I actively participate in hackathons and technical events, earning recognition for my innovative projects. I thrive in collaborative environments where I can learn, share ideas, and build impactful solutions. Outside of coding, I enjoy playing chess, watching anime, and following football and cricket. My goal is to grow as a full-stack developer and contribute to creating meaningful applications that make a real-world difference.",
 };
@@ -82,6 +82,19 @@ export const educationData = {
 // Work Experience
 export const experienceData = {
   experiences: [
+    {
+        title: 'SDE Intern',
+        company: 'TwinBots Tech',
+        period: 'December 2025 - Present',
+        description:
+          'Contributing to product development by improving UI components and understanding real world application architecture.',
+        achievements: [
+          'Collaborating with senior developers to learn system architecture and workflows.',
+          'Identifying UI bugs and fixing visual inconsistencies across pages.',
+          'Enhancing user interface components for better usability.',
+          'Applying development best practices in a real production environment.',
+        ],
+      },
     {
       title: 'FullStack Developer Intern',
       company: 'Presidio Solutions',

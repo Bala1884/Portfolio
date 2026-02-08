@@ -106,8 +106,8 @@ export default function Hero({ theme }) {
               Get In Touch
             </Button>
             <a
-              href="/Balamurugan_Resume.pdf"
-              download="Balamurugan_Resume.pdf"
+              href="/Balamurugan Resume.pdf"
+              download="Balamurugan Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -133,7 +133,7 @@ export default function Hero({ theme }) {
           >
             {[
               { icon: Github, href: 'https://github.com/Bala1884' },
-              { icon: Linkedin, href: 'www.linkedin.com/in/balamurugan-r-74612b263' },
+              { icon: Linkedin, href: 'https://www.linkedin.com/in/balamurugan-r-74612b263' },
               { icon: Mail, href: 'mailto:shakthibala1884@gmail.com' },
             ].map((social, index) => (
               <motion.a

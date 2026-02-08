@@ -97,13 +97,7 @@ export default function Projects({ theme }) {
                     <Github className="w-4 h-4 mr-2" />
                     Code
                   </Button>
-                  <Button
-                    size="sm"
-                    className="flex-1 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-600 hover:to-blue-600 text-white"
-                  >
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    Demo
-                  </Button>
+                  
                 </div>
               </div>
             </motion.div>
